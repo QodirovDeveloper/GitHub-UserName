@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>GitHub Dev Finder</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="head">
+        <h1 class="bold black">devfinder</h1>
+        <div class="theme-toggle">
+          <p>DARK</p>
+          <img src="./moon.svg" alt="Toggle dark mode" width="20px" />
+        </div>
+      </header>
+
+      <form class="search-box">
+        <span class="icon">
+          <img src="./search.png" alt="search icon" />
+        </span>
+        <input type="text" placeholder="Enter GitHub username..." />
+        <button class="bold" type="submit">Search</button>
+      </form>
+
+      <section id="profile">
+        <div class="profile-top">
+          <img id="avatar" width="120px" alt="User avatar" />
+
+          <div class="profile-info">
+            <div class="profile-header">
+              <h2 class="bold black" id="name"></h2>
+              <p class="joined">Joined <span id="joined"></span></p>
+            </div>
+            <p class="userName">@<span id="userName"></span></p>
+            <p id="bio"></p>
+
+            <div class="stats">
+              <div>
+                <p>Repos</p>
+                <span class="bold" id="publicRepos"></span>
+              </div>
+              <div>
+                <p>Followers</p>
+                <span class="bold" id="followers"></span>
+              </div>
+              <div>
+                <p>Following</p>
+                <span class="bold" id="following"></span>
+              </div>
+            </div>
+
+            <div class="extra-info">
+              <div>
+                <div class="location location-line">
+                  <img src="./loc.png" alt="Location icon" />
+                  <span id="location"></span>
+                </div>
+                <div class="location-line githubLink">
+                <img src="./url.png" alt="twitter icon" />
+                  <a id="githubLink" target="_blank">GitHub Profile</a>
+                </div>
+              </div>
+              <div class="location-line">
+                <img src="./twitter.png" alt="twitter icon" />
+                <a id="twitter" target="_blank"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
